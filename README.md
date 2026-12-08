@@ -35,5 +35,5 @@ On first launch, macOS will prompt for **System Audio Recording** permission (**
 
 ## Credits
 
-- Built with **Antigravity** (**Gemini 4 Hydrogen**) in collaboration with [@LeaderNooel](https://github.com/LeaderNooel).
+- Built with **Antigravity** (**Gemini 4 Neon**) in collaboration with [@LeaderNooel](https://github.com/LeaderNooel).
 - Haptic `MultitouchSupport` actuation bridge inspired by [os6/nospeaker](https://github.com/os6/nospeaker).
