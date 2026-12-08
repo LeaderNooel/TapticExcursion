@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+TapticExcursion.app/
+vendor/
+.DS_Store
+*.xcuserstate
